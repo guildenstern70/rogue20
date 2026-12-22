@@ -31,9 +31,9 @@ void drawDivider(SDL_Renderer* renderer, float x, float y, float width) {
 }  // namespace
 
 void renderHud(SDL_Renderer* renderer, const Player& player) {
-    const float panelX = static_cast<float>(kViewportWidth);
-    const float panelW = static_cast<float>(kSidebarWidth);
-    const float panelH = static_cast<float>(kWindowHeight);
+    constexpr auto panelX = static_cast<float>(kViewportWidth);
+    constexpr auto panelW = static_cast<float>(kSidebarWidth);
+    constexpr auto panelH = static_cast<float>(kWindowHeight);
 
     const SDL_FRect bgRect{panelX, 0.0f, panelW, panelH};
     setDrawColor(renderer, kSidebarBgColor);

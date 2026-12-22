@@ -27,10 +27,10 @@ enum class TileType : std::uint8_t {
 class WorldMap {
 public:
     void build();
-    TileType tileAt(int col, int row) const;
+    [[nodiscard]] TileType tileAt(int col, int row) const;
     void setTile(int col, int row, TileType type);
     static bool isSolid(TileType type) ;
-    bool collidesWithRect(float x, float y, float size) const;
+    [[nodiscard]] bool collidesWithRect(float x, float y, float size) const;
 
 private:
     std::array<TileType, kMapCols * kMapRows> tiles_{};
